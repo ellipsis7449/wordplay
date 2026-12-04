@@ -1007,7 +1007,8 @@
                 "major": "$~erro",
                 "minor": "$~aviso"
             },
-            "conflictLabel": "$~$severity: $conflict"
+            "conflictLabel": "$~$severity: $conflict",
+            "places": "$~É igual em $#count[$count outro lugar|$count outros lugares|$count outros lugares]."
         },
         "output": {
             "label": "saída do programa",
@@ -1146,7 +1147,8 @@
             },
             "keypad": {
                 "label": "$~Teclas que este projeto usa",
-                "any": "$~Toca para jogar"
+                "any": "$~Toca para jogar",
+                "action": "$~$key: $action"
             },
             "announce": {
                 "zoom": "$~zoom do palco $percent por cento",
@@ -1182,6 +1184,10 @@
                 "added": "$~ponto $number adicionado",
                 "removed": "$~ponto $number removido",
                 "last": "$~um caminho precisa de pelo menos dois pontos"
+            },
+            "outline": {
+                "loading": "$~A aguardar pelas formas das letras antes de qualquer coisa se mover…",
+                "boxes": "$~As formas das letras não foram transferidas, por isso estas palavras batem nas coisas como se fossem caixas."
             }
         },
         "timeline": {
@@ -2142,7 +2148,8 @@
                     "comment": {
                         "label": "submeter",
                         "tip": "Envie os seus comentários sobre este feedback."
-                    }
+                    },
+                    "expand": "$~mostrar ou ocultar os detalhes e os comentários deste feedback"
                 },
                 "mode": {
                     "label": "feedback",

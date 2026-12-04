@@ -1235,6 +1235,8 @@ type UITexts = {
         cursorDoc: Template<['description']>;
         /** [formatted] The description fo the cursor position's parent */
         cursorParent: Template<['node', 'type']>;
+        /** [formatted] Added to a conflict that is the same mistake in several places, such as a name that isn't defined and is used many times. $count is how many places other than this one. */
+        places: Template<['#count']>;
         /** [formatted] The prompt to line more about the cursor node */
         learn: FormattedText;
         /** [formatted] What function should say when evaluating */
@@ -1575,6 +1577,14 @@ type UITexts = {
             /** [plain] Chip shown when an instrument's recordings couldn't load and it will sound synthesized */
             synthesized: Template<['instruments']>;
         };
+        /** Chips explaining why output that collides by its letter shapes
+         *  hasn't started moving, or why it collides by boxes instead */
+        outline: {
+            /** [plain] Chip shown while letter shapes download; nothing that collides by them moves until they arrive */
+            loading: string;
+            /** [plain] Chip shown when letter shapes couldn't download, so output collides by its boxes instead */
+            boxes: string;
+        };
         /** The buttons offered on a touch screen in place of the on-screen
          *  keyboard, for a project that responds to a known set of keys */
         keypad: {
@@ -1582,6 +1592,8 @@ type UITexts = {
             label: string;
             /** [plain] Label for the single button shown when a project responds to any key */
             any: string;
+            /** [plain] Accessible name of a key whose purpose was found in the project's code; $key is the key's name, $action the name of the project's function it runs (e.g. "j: jump") */
+            action: Template<['key', 'action']>;
         };
     };
     /** The documentation browser */
@@ -2632,6 +2644,8 @@ type UITexts = {
                 delete: ConfirmText;
                 /** [plain] Like feedback */
                 like: string;
+                /** [plain] Tooltip and ARIA-label for the toggle that shows or hides one feedback entry's details and comments */
+                expand: string;
                 /** Close the feedback */
                 close: ButtonText;
                 /** Submit comment */

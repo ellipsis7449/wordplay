@@ -751,7 +751,8 @@
                 "major": "$~エラー",
                 "minor": "$~警告"
             },
-            "conflictLabel": "$~$severity: $conflict"
+            "conflictLabel": "$~$severity: $conflict",
+            "places": "$~ほかの$#count[$count か所]でも同じです。"
         },
         "output": {
             "label": "$~ステージ",
@@ -890,7 +891,8 @@
             },
             "keypad": {
                 "label": "$~このプロジェクトが使うキー",
-                "any": "$~タップして再生"
+                "any": "$~タップして再生",
+                "action": "$~$key: $action"
             },
             "announce": {
                 "zoom": "$~ステージのズーム $percentパーセント",
@@ -926,6 +928,10 @@
                 "added": "$~点 $number を追加しました",
                 "removed": "$~点 $number を削除しました",
                 "last": "$~道には少なくとも2つの点が必要だよ"
+            },
+            "outline": {
+                "loading": "$~動き出す前に、文字の形を待っています…",
+                "boxes": "$~文字の形をダウンロードできなかったので、これらの言葉は箱のようなものとしてぶつかります。"
             }
         },
         "timeline": {
@@ -1849,7 +1855,8 @@
                     "comment": {
                         "label": "$~送信",
                         "tip": "$~このフィードバックにコメントを送る。"
-                    }
+                    },
+                    "expand": "$~このフィードバックの詳細とコメントを表示したり隠したりします"
                 },
                 "mode": {
                     "label": "$~フィードバック",

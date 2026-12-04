@@ -756,7 +756,8 @@
                 "major": "$~fel",
                 "minor": "$~varning"
             },
-            "conflictLabel": "$~$severity: $conflict"
+            "conflictLabel": "$~$severity: $conflict",
+            "places": "$~Det är likadant på $#count[$count annan plats|$count andra platser]."
         },
         "output": {
             "label": "$~scen",
@@ -895,7 +896,8 @@
             },
             "keypad": {
                 "label": "$~Tangenter som detta projekt använder",
-                "any": "$~Tryck för att spela"
+                "any": "$~Tryck för att spela",
+                "action": "$~$key: $action"
             },
             "announce": {
                 "zoom": "$~scenens zoom $percent procent",
@@ -931,6 +933,10 @@
                 "added": "$~lade till punkt $number",
                 "removed": "$~tog bort punkt $number",
                 "last": "$~en bana behöver minst två punkter"
+            },
+            "outline": {
+                "loading": "$~Väntar på bokstävernas former innan något rör sig…",
+                "boxes": "$~Bokstävernas former laddades inte ner, så orden krockar med saker som om de vore lådor."
             }
         },
         "timeline": {
@@ -1856,7 +1862,8 @@
                     "comment": {
                         "label": "$~överlämna",
                         "tip": "$~skicka in en kommentar om denna återkoppling."
-                    }
+                    },
+                    "expand": "$~visa eller dölj detaljerna och kommentarerna för den här feedbacken"
                 },
                 "mode": {
                     "label": "$~återkoppling",

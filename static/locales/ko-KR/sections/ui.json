@@ -727,7 +727,8 @@
                 "major": "$~오류",
                 "minor": "$~경고"
             },
-            "conflictLabel": "$~$severity: $conflict"
+            "conflictLabel": "$~$severity: $conflict",
+            "places": "$~다른 $#count[$count곳]에서도 똑같습니다."
         },
         "output": {
             "label": "$~무대",
@@ -866,7 +867,8 @@
             },
             "keypad": {
                 "label": "$~이 프로젝트가 사용하는 키",
-                "any": "$~눌러서 재생하기"
+                "any": "$~눌러서 재생하기",
+                "action": "$~$key: $action"
             },
             "announce": {
                 "zoom": "$~무대 확대 $percent 퍼센트",
@@ -902,6 +904,10 @@
                 "added": "$~$number 점 추가됨",
                 "removed": "$~$number 점 제거됨",
                 "last": "$~경로에는 최소한 두 개의 점이 필요합니다"
+            },
+            "outline": {
+                "loading": "$~무엇이든 움직이기 전에 글자 모양을 기다리는 중입니다…",
+                "boxes": "$~글자 모양을 내려받지 못해서, 이 단어들이 상자처럼 물체에 부딪힙니다."
             }
         },
         "timeline": {
@@ -1822,7 +1828,8 @@
                     "comment": {
                         "label": "$~제출하다",
                         "tip": "$~이 의견에 댓글 보내기."
-                    }
+                    },
+                    "expand": "$~이 피드백의 자세한 내용과 댓글을 보이거나 숨깁니다"
                 },
                 "mode": {
                     "label": "$~의견",

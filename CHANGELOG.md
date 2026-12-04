@@ -4,6 +4,47 @@ We'll note all notable changes in this file, including bug fixes, enhancements, 
 Dates are in `YYYY-MM-DD` format and versions are in [semantic versioning](http://semver.org/) format.
 These notes are publicly posted in [production](https://wordplay.dev/updates), so we write them to an audience of teachers and youth.
 
+## 0.43.2 - 2026-12-03
+
+### Fixed
+
+- 🎬 A `Scene` that waits for a click now stops at each click, instead of letting one click pass two of them.
+- 📖 In the [Guide](https://wordplay.dev/guide), code now shows names like `Scene` instead of their emoji, types no longer have a stray `>` after them, and stepping back to the start of an example no longer makes it very tall.
+- 🖱️ While a project plays, a click on the stage now passes through output that can't be chosen, like a phrase that follows the pointer, and no longer selects its words.
+- 🖱️ A click on a playing stage now reaches selectable output beneath a group, a click on a custom character chooses its phrase, and `Button` lets go even when released off the stage.
+
+## 0.43.1 - 2026-11-28
+
+### Added
+
+- 🛠️ We added `npm run l10n`, a guided way for translators to see what each language still needs, fix it, and translate it.
+
+### Changed
+
+- ⌨️ On a touch screen, the keys shown under a stage now say what each one does, using the names of the functions in your code.
+- ☑️ Checkboxes are bigger and easier to tap, and each one now lines up with the middle of its label.
+- 🎨 The [Characters](https://wordplay.dev/characters) page now tells you when you haven't made any characters yet.
+- 🌐 The function you give to a set's `translate` is now called `translator`, as it is for lists and maps, and its old name still works.
+
+### Fixed
+
+- 💬 In the feedback list, an arrow button now opens and closes each entry, and screen readers say whether it is open.
+- 📱 We fixed the Building Blocks example on tablets: what you're carrying stays on screen, the instructions sit above the keys, and a stray tap no longer skips them.
+- 🌐 We removed stray slashes, like the ones in `/Enter/`, from the words on stage in some translated examples. (#1522)
+- 🌐 In localization mode, the banner at the top of the page now scrolls instead of growing, so the project below it stays usable on short screens.
+- 🧲 We fixed text that collides by its shape acting like a box after a dropped connection: the stage now waits for its letters and tries the download again.
+
+## 0.43.0 - 2026-11-21
+
+### Changed
+
+- 🚦 A missing or extra parenthesis, bracket, quote or `¶` is now one conflict where the mistake is, with a repair that adds or removes it, instead of conflicts on every line after it. (#1146)
+- 🚦 A name that isn't defined is now one conflict that says how many other places use it, and its repair renames all of them at once.
+
+### Fixed
+
+- 📖 The [Guide](https://wordplay.dev/guide) pages for `Objects` and `Contour` no longer stop partway through.
+
 ## 0.42.1 - 2026-11-20
 
 ### Fixed

@@ -13111,12 +13111,60 @@
                                     "additionalProperties": false,
                                     "description": "Conflicts that this node can generate",
                                     "properties": {
+                                        "StrayDelimiter": {
+                                            "additionalProperties": false,
+                                            "description": "When a delimiter (a parenthesis, bracket, quote, etc.) goes with nothing: there is no delimiter that it opens or closes. Description inputs: $delimiter: the delimiter",
+                                            "properties": {
+                                                "explanation": {
+                                                    "$ref": "#/definitions/Template%3C%5B%22delimiter%22%5D%3E",
+                                                    "description": "[formatted] The text that describes this conflict on the node which generated it."
+                                                },
+                                                "name": {
+                                                    "description": "[plain] The short header to describe the conflict; a label, not a Wordplay identifier, so spaces are fine",
+                                                    "type": "string"
+                                                },
+                                                "resolution": {
+                                                    "$ref": "#/definitions/Template%3C%5B%22delimiter%22%5D%3E",
+                                                    "description": "[formatted] Action description for the repair this conflict offers"
+                                                }
+                                            },
+                                            "required": [
+                                                "explanation",
+                                                "name",
+                                                "resolution"
+                                            ],
+                                            "type": "object"
+                                        },
                                         "UnclosedDelimiter": {
                                             "additionalProperties": false,
                                             "description": "When a delimiter is unclosed. Description inputs: $1: unclosed token, $2: opening delimiter",
                                             "properties": {
                                                 "explanation": {
                                                     "$ref": "#/definitions/Template%3C%5B%22unclosed%22%2C%22expected%22%5D%3E",
+                                                    "description": "[formatted] The text that describes this conflict on the node which generated it."
+                                                },
+                                                "name": {
+                                                    "description": "[plain] The short header to describe the conflict; a label, not a Wordplay identifier, so spaces are fine",
+                                                    "type": "string"
+                                                },
+                                                "resolution": {
+                                                    "$ref": "#/definitions/Template%3C%5B%22expected%22%5D%3E",
+                                                    "description": "[formatted] Action description for the repair this conflict offers"
+                                                }
+                                            },
+                                            "required": [
+                                                "explanation",
+                                                "name",
+                                                "resolution"
+                                            ],
+                                            "type": "object"
+                                        },
+                                        "UnopenedDelimiter": {
+                                            "additionalProperties": false,
+                                            "description": "When a closing delimiter has no delimiter that opened it. Description inputs: $unopened: the closing delimiter, $expected: the missing opening delimiter",
+                                            "properties": {
+                                                "explanation": {
+                                                    "$ref": "#/definitions/Template%3C%5B%22unopened%22%2C%22expected%22%5D%3E",
                                                     "description": "[formatted] The text that describes this conflict on the node which generated it."
                                                 },
                                                 "name": {
@@ -13156,7 +13204,9 @@
                                     },
                                     "required": [
                                         "UnparsableConflict",
-                                        "UnclosedDelimiter"
+                                        "UnclosedDelimiter",
+                                        "StrayDelimiter",
+                                        "UnopenedDelimiter"
                                     ],
                                     "type": "object"
                                 },
@@ -17549,6 +17599,10 @@
                                     "$ref": "#/definitions/Template%3C%5B%22description%22%5D%3E",
                                     "description": "[formatted] The description of what the selected node does. $1: the node description."
                                 },
+                                "places": {
+                                    "$ref": "#/definitions/Template%3C%5B%22%23count%22%5D%3E",
+                                    "description": "[formatted] Added to a conflict that is the same mistake in several places, such as a name that isn't defined and is used many times. $count is how many places other than this one."
+                                },
                                 "severity": {
                                     "additionalProperties": false,
                                     "description": "The severity words shown on and announced with each conflict, so severity never rides on color alone.",
@@ -17575,6 +17629,7 @@
                                 "cursor",
                                 "cursorDoc",
                                 "cursorParent",
+                                "places",
                                 "learn",
                                 "evaluating",
                                 "space",
@@ -18331,6 +18386,10 @@
                                                     "$ref": "#/definitions/ConfirmText",
                                                     "description": "Delete"
                                                 },
+                                                "expand": {
+                                                    "description": "[plain] Tooltip and ARIA-label for the toggle that shows or hides one feedback entry's details and comments",
+                                                    "type": "string"
+                                                },
                                                 "like": {
                                                     "description": "[plain] Like feedback",
                                                     "type": "string"
@@ -18349,6 +18408,7 @@
                                                 "submit",
                                                 "delete",
                                                 "like",
+                                                "expand",
                                                 "close",
                                                 "comment"
                                             ],
@@ -22892,6 +22952,10 @@
                                     "additionalProperties": false,
                                     "description": "The buttons offered on a touch screen in place of the on-screen keyboard, for a project that responds to a known set of keys",
                                     "properties": {
+                                        "action": {
+                                            "$ref": "#/definitions/Template%3C%5B%22key%22%2C%22action%22%5D%3E",
+                                            "description": "[plain] Accessible name of a key whose purpose was found in the project's code; $key is the key's name, $action the name of the project's function it runs (e.g. \"j: jump\")"
+                                        },
                                         "any": {
                                             "description": "[plain] Label for the single button shown when a project responds to any key",
                                             "type": "string"
@@ -22901,7 +22965,7 @@
                                             "type": "string"
                                         }
                                     },
-                                    "required": ["label", "any"],
+                                    "required": ["label", "any", "action"],
                                     "type": "object"
                                 },
                                 "label": {
@@ -22981,6 +23045,22 @@
                                         }
                                     },
                                     "required": ["locale", "default"],
+                                    "type": "object"
+                                },
+                                "outline": {
+                                    "additionalProperties": false,
+                                    "description": "Chips explaining why output that collides by its letter shapes hasn't started moving, or why it collides by boxes instead",
+                                    "properties": {
+                                        "boxes": {
+                                            "description": "[plain] Chip shown when letter shapes couldn't download, so output collides by its boxes instead",
+                                            "type": "string"
+                                        },
+                                        "loading": {
+                                            "description": "[plain] Chip shown while letter shapes download; nothing that collides by them moves until they arrive",
+                                            "type": "string"
+                                        }
+                                    },
+                                    "required": ["loading", "boxes"],
                                     "type": "object"
                                 },
                                 "permission": {
@@ -23299,6 +23379,7 @@
                                 "download",
                                 "sensor",
                                 "sound",
+                                "outline",
                                 "keypad"
                             ],
                             "type": "object"
@@ -24342,6 +24423,10 @@
                                             ],
                                             "type": "object"
                                         },
+                                        "empty": {
+                                            "description": "[plain] Shown in place of the character list when the creator has made no characters yet",
+                                            "type": "string"
+                                        },
                                         "error": {
                                             "additionalProperties": false,
                                             "properties": {
@@ -24395,6 +24480,7 @@
                                         "button",
                                         "subheader",
                                         "unnamed",
+                                        "empty",
                                         "error"
                                     ],
                                     "type": "object"
@@ -31938,7 +32024,7 @@
                 },
                 "unmoderated": {
                     "$ref": "#/definitions/HeaderAndExplanationText",
-                    "description": "What to sa when content has not yet been moderated"
+                    "description": "What to say when content has not yet been moderated"
                 },
                 "warning": {
                     "$ref": "#/definitions/HeaderAndExplanationText",
@@ -32649,6 +32735,9 @@
         "Template<[\"degree\",\"beat\"]>": {
             "type": "string"
         },
+        "Template<[\"delimiter\"]>": {
+            "type": "string"
+        },
         "Template<[\"description\",\"columns\",\"rows\"]>": {
             "type": "string"
         },
@@ -32746,6 +32835,9 @@
             "type": "string"
         },
         "Template<[\"jumping\"]>": {
+            "type": "string"
+        },
+        "Template<[\"key\",\"action\"]>": {
             "type": "string"
         },
         "Template<[\"key\",\"value\"]>": {
@@ -33091,6 +33183,9 @@
             "type": "string"
         },
         "Template<[\"unit\"]>": {
+            "type": "string"
+        },
+        "Template<[\"unopened\",\"expected\"]>": {
             "type": "string"
         },
         "Template<[\"url\"]>": {

@@ -1142,7 +1142,8 @@
                 "highlightMajor": "$~is ghalti ka code editor mein dikhayein",
                 "highlightMinor": "$~is khabardaar ka code editor mein dikhayein",
                 "highlightStep": "$~is chalane ke marhale ka code editor mein dikhayein"
-            }
+            },
+            "places": "$~Yeh $#count[$count doosri jagah|$count doosri jagahon] mein bhi aisa hi hai."
         },
         "wellspring": {
             "label": "$~code ki palette",
@@ -1373,7 +1374,12 @@
             },
             "keypad": {
                 "label": "$~Is mansooba ki istemaal hone wali kunjiyan",
-                "any": "$~Chalane ke liye tap karein"
+                "any": "$~Chalane ke liye tap karein",
+                "action": "$~$key: $action"
+            },
+            "outline": {
+                "loading": "$~Kuch bhi hilne se pehle huroof ki shaklon ka intezaar hai…",
+                "boxes": "$~Huroof ki shaklein download nahin huin, is liye yeh alfaaz cheezon se dibbon ki tarah takraate hain."
             }
         },
         "timeline": {
@@ -2353,7 +2359,8 @@
                     "comment": {
                         "label": "$~jama karein",
                         "tip": "$~is raay par tabsira jama karein."
-                    }
+                    },
+                    "expand": "$~is feedback ki tafseelaat aur tabsire dikhayein ya chhupayein"
                 },
                 "mode": {
                     "label": "$~raay",

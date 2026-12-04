@@ -1009,7 +1009,8 @@
                 "major": "$~eroare",
                 "minor": "$~avertizare"
             },
-            "conflictLabel": "$~$severity: $conflict"
+            "conflictLabel": "$~$severity: $conflict",
+            "places": "$~Este la fel în $#count[$count alt loc|$count alte locuri|$count de alte locuri]."
         },
         "output": {
             "label": "$~etapă",
@@ -1148,7 +1149,8 @@
             },
             "keypad": {
                 "label": "$~Tastele pe care le folosește acest proiect",
-                "any": "$~Atinge pentru a reda"
+                "any": "$~Atinge pentru a reda",
+                "action": "$~$key: $action"
             },
             "announce": {
                 "zoom": "$~zoom scenă $percent la sută",
@@ -1184,6 +1186,10 @@
                 "added": "$~punct adăugat $number",
                 "removed": "$~punct eliminat $number",
                 "last": "$~un traseu are nevoie de cel puțin două puncte"
+            },
+            "outline": {
+                "loading": "$~Se așteaptă formele literelor înainte să se miște ceva…",
+                "boxes": "$~Formele literelor nu s-au descărcat, așa că aceste cuvinte se lovesc de lucruri ca niște cutii."
             }
         },
         "timeline": {
@@ -2157,7 +2163,8 @@
                     "comment": {
                         "label": "$~trimite",
                         "tip": "$~trimiteți un comentariu la acest feedback."
-                    }
+                    },
+                    "expand": "$~arată sau ascunde detaliile și comentariile acestui feedback"
                 },
                 "mode": {
                     "label": "$~feedback",

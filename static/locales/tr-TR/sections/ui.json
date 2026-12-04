@@ -756,7 +756,8 @@
                 "major": "$~hata",
                 "minor": "$~uyarı"
             },
-            "conflictLabel": "$~$severity: $conflict"
+            "conflictLabel": "$~$severity: $conflict",
+            "places": "$~Aynısı $#count[$count başka yerde|$count başka yerde] de var."
         },
         "output": {
             "label": "$~sahne",
@@ -895,7 +896,8 @@
             },
             "keypad": {
                 "label": "$~Bu projenin kullandığı anahtarlar",
-                "any": "$~Oynamak için dokun"
+                "any": "$~Oynamak için dokun",
+                "action": "$~$key: $action"
             },
             "announce": {
                 "zoom": "$~sahne yakınlaştırması yüzde $percent",
@@ -931,6 +933,10 @@
                 "added": "$~$number numaralı nokta eklendi",
                 "removed": "$~$number numaralı nokta kaldırıldı",
                 "last": "$~bir yolun en az iki noktaya ihtiyacı vardır"
+            },
+            "outline": {
+                "loading": "$~Hiçbir şey hareket etmeden önce harf şekilleri bekleniyor…",
+                "boxes": "$~Harf şekilleri indirilemedi, bu yüzden bu sözcükler nesnelere kutular gibi çarpıyor."
             }
         },
         "timeline": {
@@ -1854,7 +1860,8 @@
                     "comment": {
                         "label": "$~göndermek",
                         "tip": "$~bu geri bildirime yorum gönder."
-                    }
+                    },
+                    "expand": "$~bu geri bildirimin ayrıntılarını ve yorumlarını göster veya gizle"
                 },
                 "mode": {
                     "label": "$~geri bildirim",

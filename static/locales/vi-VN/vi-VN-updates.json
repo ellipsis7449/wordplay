@@ -1079,6 +1079,27 @@
         "e3b7a19e44392": "$~Việc đổi tên một lớp học hoặc phòng trưng bày không còn xóa mất người vừa được thêm vào cùng lúc.",
         "e64f54009f821": "$~Các thư mục và những cài đặt khác bạn đổi trên một máy tính không còn bị xóa bởi một máy tính khác bạn để mở.",
         "e42ff6b707cdc": "$~Các tin nhắn trò chuyện mà người khác gửi khi bạn ngoại tuyến không còn bị xóa khi bạn kết nối lại.",
-        "e4420e66c0d11": "$~Việc lưu một ký tự tùy chỉnh không còn làm mất những thay đổi mới hơn của ký tự khác."
+        "e4420e66c0d11": "$~Việc lưu một ký tự tùy chỉnh không còn làm mất những thay đổi mới hơn của ký tự khác.",
+        "ee7ad9a6b11e5": "$~Thiếu hoặc thừa một dấu ngoặc đơn, dấu ngoặc vuông, dấu nháy hoặc \\¶\\is\nnow\none\nconflict\nwhere\nthe\nmistake\nis\n,witharepairthataddsorremovesit,insteadofconflictsoneverylineafterit.(<1146@https://github.com/wordplaydev/wordplay/issues/1146>)¶¶",
+        "e834452260d8f": "$~Một tên chưa được định nghĩa giờ chỉ là một xung đột, cho biết có bao nhiêu chỗ khác dùng nó, và cách sửa sẽ đổi tên tất cả các chỗ đó cùng một lúc.",
+        "e7f51c8353c3a": "$~Các trang <Sổ tay hướng dẫn@https://wordplay.dev/guide> về \\ĐốiTượng\\ và \\Đườngviền\\ không còn bị dừng giữa chừng nữa.",
+        "ef8844bd76bc9": "$~Các nút dưới mỗi nhân vật trong phòng trưng bày không còn chồng lên nút của nhân vật bên cạnh, và tên của phòng trưng bày không còn bị cắt mất.",
+        "e148a40c1fbbb": "$~Giáo viên giờ có thể tạo tài khoản cho học sinh vào lớp muộn, ngay từ trang của lớp.",
+        "e361f5cf3dffa": "$~Trong chế độ khối, \\+\\ sau một danh sách giờ thêm một chỗ trống để bạn gõ vào, menu của nó gợi ý thêm những thứ danh sách đã có, và mỗi số chỉ hiện một menu đơn vị thay vì hai. (<1484@https://github.com/wordplaydev/wordplay/issues/1484>)",
+        "efc7f487b7fb7": "$~Khi tham gia bằng tên người dùng và mật khẩu, hệ thống không còn báo thất bại khi thật ra đã tạo tài khoản cho bạn, và thử lại giờ sẽ đăng nhập cho bạn.",
+        "ecc16fa29a890": "$~Bảng mã trong chế độ khối không còn đóng lại khi bạn bấm trượt một khối, không còn hiện những khối trông giống nhau, và cho các khối nhỏ một ô dễ nắm hơn. (<1484@https://github.com/wordplaydev/wordplay/issues/1484>)",
+        "e4f96aeb7dbf0": "$~Một \\Cảnh\\ chờ một cú nhấp giờ sẽ dừng lại ở mỗi cú nhấp. Một cú nhấp không còn vượt qua hai chỗ chờ cùng lúc nữa.",
+        "ed2055f0190f9": "$~Trong <sổ tay hướng dẫn@https://wordplay.dev/guide>, mã số giờ hiển thị các tên như \\Cảnh\\ thay vì biểu tượng cảm xúc của chúng, các kiểu không còn bị thừa dấu \\>\\ phía sau, và khi lùi về đầu một ví dụ thì ví dụ không còn bị kéo cao quá mức.",
+        "ee7031f24974c": "$~Chúng tôi đã thêm \\npm\nrun\nl10n\\, một cách có hướng dẫn để người dịch xem mỗi ngôn ngữ còn thiếu gì, sửa lại và dịch nó.",
+        "ea0aceb09dd0b": "$~Trên màn hình cảm ứng, các phím hiển thị bên dưới sân khấu giờ cho biết mỗi phím làm gì, dùng tên các hàm trong mã số của bạn.",
+        "e03a30db77618": "$~Các ô chọn giờ lớn hơn và dễ chạm hơn, và mỗi ô giờ nằm thẳng hàng với giữa nhãn của nó.",
+        "e5fbfb5119d18": "$~Trang <Nhân vật@https://wordplay.dev/characters> giờ cho bạn biết khi bạn chưa tạo nhân vật nào.",
+        "ea64ad5f2e391": "$~Hàm bạn đưa vào \\translate\\ của một tập hợp giờ có tên là \\translator\\, giống như với danh sách và bản đồ, và tên cũ vẫn dùng được.",
+        "ed24efa1d9710": "$~Trong danh sách phản hồi, một nút mũi tên giờ mở và đóng từng mục, và trình đọc màn hình cho biết mục đó đang mở hay đóng.",
+        "ed7e67ff091f3": "$~Chúng tôi đã sửa ví dụ Khối xây dựng trên máy tính bảng: thứ bạn đang mang vẫn hiện trên màn hình, phần hướng dẫn nằm phía trên các phím, và một lần chạm nhầm không còn bỏ qua chúng nữa.",
+        "efff036dd9dcb": "$~Chúng tôi đã xóa các dấu gạch chéo thừa, như những dấu trong \\/Enter/\\, khỏi các từ trên sân khấu trong một số ví dụ đã dịch. (<1522@https://github.com/wordplaydev/wordplay/issues/1522>)",
+        "ef9fb24c89540": "$~Trong chế độ bản địa hóa, biểu ngữ ở đầu trang giờ cuộn thay vì to ra, nên dự án bên dưới vẫn dùng được trên màn hình thấp.",
+        "e6781e69e236f": "$~Chúng tôi đã sửa lỗi chữ va chạm theo hình dạng bị xử lý như một cái hộp sau khi mất kết nối: sân khấu giờ chờ các chữ cái của nó và thử tải lại.",
+        "e94c4a883e4ff": "$~Khi một dự án đang chạy, nhấp chuột vào sân khấu giờ sẽ xuyên qua phần đầu ra không thể chọn, như một cụm từ đi theo con trỏ, và không còn chọn các từ của nó nữa."
     }
 }

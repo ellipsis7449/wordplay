@@ -1009,7 +1009,8 @@
                 "major": "$~lỗi",
                 "minor": "$~cảnh báo"
             },
-            "conflictLabel": "$~$severity: $conflict"
+            "conflictLabel": "$~$severity: $conflict",
+            "places": "$~Nó cũng giống vậy ở $#count[$count nơi khác]."
         },
         "output": {
             "label": "$~sân khấu",
@@ -1148,7 +1149,8 @@
             },
             "keypad": {
                 "label": "$~Các chìa khóa mà dự án này sử dụng",
-                "any": "$~Chạm để chơi"
+                "any": "$~Chạm để chơi",
+                "action": "$~$key: $action"
             },
             "announce": {
                 "zoom": "$~thu phóng sân khấu $percent phần trăm",
@@ -1184,6 +1186,10 @@
                 "added": "$~đã thêm điểm $number",
                 "removed": "$~đã xóa điểm $number",
                 "last": "$~một đường đi cần ít nhất hai điểm"
+            },
+            "outline": {
+                "loading": "$~Đang chờ hình dạng của các chữ cái trước khi mọi thứ di chuyển…",
+                "boxes": "$~Hình dạng của các chữ cái không tải xuống được, nên những từ này va vào mọi thứ như những chiếc hộp."
             }
         },
         "timeline": {
@@ -2146,7 +2152,8 @@
                     "comment": {
                         "label": "$~nộp",
                         "tip": "$~Hãy gửi nhận xét về phản hồi này."
-                    }
+                    },
+                    "expand": "$~hiện hoặc ẩn chi tiết và bình luận của phản hồi này"
                 },
                 "mode": {
                     "label": "$~nhận xét",

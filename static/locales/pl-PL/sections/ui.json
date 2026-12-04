@@ -751,7 +751,8 @@
                 "major": "$~błąd",
                 "minor": "$~ostrzeżenie"
             },
-            "conflictLabel": "$~$severity: $conflict"
+            "conflictLabel": "$~$severity: $conflict",
+            "places": "$~To samo jest w $#count[$count innym miejscu|$count innych miejscach|$count innych miejscach|$count innych miejscach]."
         },
         "output": {
             "label": "$~scena",
@@ -890,7 +891,8 @@
             },
             "keypad": {
                 "label": "$~Klawisze, których używa ten projekt",
-                "any": "$~Dotknij, aby zagrać"
+                "any": "$~Dotknij, aby zagrać",
+                "action": "$~$key: $action"
             },
             "announce": {
                 "zoom": "$~powiększenie sceny $percent procent",
@@ -926,6 +928,10 @@
                 "added": "$~dodano punkt $number",
                 "removed": "$~usunięto punkt $number",
                 "last": "$~ścieżka potrzebuje przynajmniej dwóch punktów"
+            },
+            "outline": {
+                "loading": "$~Czekam na kształty liter, zanim cokolwiek się ruszy…",
+                "boxes": "$~Kształty liter się nie pobrały, więc te słowa zderzają się z rzeczami jak pudełka."
             }
         },
         "timeline": {
@@ -1853,7 +1859,8 @@
                     "comment": {
                         "label": "$~składać",
                         "tip": "$~wyślij komentarz do tej opinii."
-                    }
+                    },
+                    "expand": "$~pokaż lub ukryj szczegóły i komentarze do tej opinii"
                 },
                 "mode": {
                     "label": "$~opinia",

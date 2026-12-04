@@ -27,6 +27,8 @@ const SweepTests = [
     'src/edit/markup/markupCorpus.test.ts',
     'src/examples/corpusPreamble.test.ts',
     'src/examples/localizedExamples.test.ts',
+    'src/parser/delimiterCorpus.test.ts',
+    'src/parser/editCensusCorpus.test.ts',
     'src/util/verify-locales/exampleNamesSync.test.ts',
     'src/util/verify-locales/howToStructureSync.test.ts',
     'src/util/verify-locales/keyNamesSync.test.ts',
@@ -54,7 +56,7 @@ export const SweepMarker =
 export const SweepTriggers = [
     'static/examples/',
     'static/locales/',
-    'src/locale/en-US\\.json',
+    'src/locale/en-US/sections/',
     'src/util/verify-locales/',
     'src/examples/',
 ];
